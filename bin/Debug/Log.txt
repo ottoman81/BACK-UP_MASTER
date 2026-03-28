@@ -1,0 +1,1898 @@
+02.05.2021 16:26:00 - Program Started
+02.05.2021 16:26:54 - Program Started
+02.05.2021 16:26:59 - FTP Enabled.
+
+02.05.2021 16:27:00 - FTP Disabled.
+
+02.05.2021 16:27:01 - Program Exit
+
+
+02.08.2021 15:19:56 - Program Started
+02.08.2021 15:19:57 - Program Exit
+
+
+02.08.2021 16:01:15 - Program Started
+02.08.2021 16:01:18 - FTP Enabled.
+
+02.08.2021 16:01:18 - DB is authanticated.
+
+02.08.2021 16:01:43 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.08.2021 16:01:44 - DB 'mbd' is selected for backup CHECKED
+
+02.08.2021 16:01:45 - DB 'ReportServer$STDSERVER' is selected for backup CHECKED
+
+02.08.2021 16:01:46 - DB 'ReportServer$STDSERVERTempDB' is selected for backup CHECKED
+
+02.08.2021 16:01:47 - Selected DB's: LOGO_DB,mbd,ReportServer$STDSERVER,ReportServer$STDSERVERTempDB
+02.08.2021 16:02:02 - Auto Backup Enabled at 8.02.2021 16:02:02
+
+
+02.08.2021 16:05:02 - Ok its time to Backup. Trying to Backup.
+02.08.2021 16:05:15 - Backup has been completed successfuly of '4'DB. Total DB's to been backed up are '4'.
+02.08.2021 16:05:18 - Backup has been completed successfuly of '3'DB. Total DB's to been backed up are '4'.
+02.08.2021 16:05:20 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '4'.
+02.08.2021 16:05:23 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '4'.
+02.08.2021 16:05:23 - Backup Task Completed!
+
+
+02.08.2021 16:06:26 - Auto Backup Disabled at 8.02.2021 16:06:26
+
+
+02.08.2021 16:07:50 - Program Exit
+
+
+02.09.2021 09:50:11 - Program Started
+02.09.2021 09:50:16 - Program Exit
+
+
+02.09.2021 09:50:27 - Program Started
+02.09.2021 09:50:31 - Program Exit
+
+
+02.09.2021 09:51:16 - Program Started
+02.09.2021 09:51:23 - Program Exit
+
+
+02.09.2021 11:45:28 - Program Started
+02.09.2021 11:45:32 - Program Exit
+
+
+02.09.2021 11:48:52 - Program Started
+02.09.2021 11:48:55 - FTP Enabled.
+
+02.09.2021 11:48:55 - DB is authanticated.
+
+02.09.2021 11:49:17 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.09.2021 11:49:21 - DB 'mbd' is selected for backup CHECKED
+
+02.09.2021 11:49:23 - Selected DB's: LOGO_DB,mbd
+02.09.2021 11:49:33 - Auto Backup Enabled at 9.02.2021 11:49:33
+
+
+02.09.2021 11:51:33 - Ok its time to Backup. Trying to Backup.
+02.09.2021 11:51:43 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '2'.
+02.09.2021 11:51:46 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '2'.
+02.09.2021 11:51:46 - Backup Task Completed!
+
+
+02.09.2021 11:52:15 - Auto Backup Disabled at 9.02.2021 11:52:15
+
+
+02.09.2021 11:52:39 - Program Exit
+
+
+02.09.2021 11:54:28 - Program Started
+02.09.2021 11:54:31 - FTP Enabled.
+
+02.09.2021 11:54:31 - DB is authanticated.
+
+02.09.2021 11:54:38 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.09.2021 11:54:40 - DB 'mbd' is selected for backup CHECKED
+
+02.09.2021 11:54:42 - DB 'ReportServer$STDSERVER' is selected for backup CHECKED
+
+02.09.2021 11:54:43 - DB 'ReportServer$STDSERVERTempDB' is selected for backup CHECKED
+
+02.09.2021 11:54:44 - Selected DB's: LOGO_DB,mbd,ReportServer$STDSERVER,ReportServer$STDSERVERTempDB
+02.09.2021 11:54:52 - Auto Backup Enabled at 9.02.2021 11:54:52
+
+
+02.09.2021 11:55:52 - Ok its time to Backup. Trying to Backup.
+02.09.2021 11:56:03 - Backup has been completed successfuly of '4'DB. Total DB's to been backed up are '4'.
+02.09.2021 11:56:06 - Backup has been completed successfuly of '3'DB. Total DB's to been backed up are '4'.
+02.09.2021 11:56:07 - Auto Backup Enabled at 9.02.2021 11:56:07
+
+
+02.09.2021 11:56:08 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '4'.
+02.09.2021 11:56:08 - Backup Task Completed!
+
+
+02.09.2021 11:59:03 - Program Started
+02.09.2021 11:59:07 - FTP Enabled.
+
+02.09.2021 11:59:07 - DB is authanticated.
+
+02.09.2021 11:59:09 - FTP Auth success.
+
+02.09.2021 11:59:55 - Program Exit
+
+
+02.09.2021 12:26:10 - Program Started
+02.09.2021 12:26:14 - FTP Enabled.
+
+02.09.2021 12:26:14 - DB is authanticated.
+
+02.09.2021 12:26:18 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.09.2021 12:26:19 - DB 'mbd' is selected for backup CHECKED
+
+02.09.2021 12:26:19 - DB 'ReportServer$STDSERVER' is selected for backup CHECKED
+
+02.09.2021 12:26:20 - DB 'ReportServer$STDSERVERTempDB' is selected for backup CHECKED
+
+02.09.2021 12:26:21 - Selected DB's: LOGO_DB,mbd,ReportServer$STDSERVER,ReportServer$STDSERVERTempDB
+02.09.2021 12:26:29 - Auto Backup Enabled at 9.02.2021 12:26:29
+
+
+02.09.2021 12:26:47 - FTP Auth success.
+
+02.09.2021 12:27:29 - Ok its time to Backup. Trying to Backup.
+02.09.2021 12:27:35 - Auto Backup Enabled at 9.02.2021 12:27:35
+
+
+02.09.2021 12:27:40 - Backup has been completed successfuly of '4'DB. Total DB's to been backed up are '4'.
+02.09.2021 12:27:43 - Backup has been completed successfuly of '3'DB. Total DB's to been backed up are '4'.
+02.09.2021 12:27:46 - FTP Auth success.
+
+02.09.2021 12:27:46 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '4'.
+02.09.2021 12:27:46 - Auto Backup Disabled at 9.02.2021 12:27:46
+
+
+02.09.2021 12:27:54 - Auto Backup Enabled at 9.02.2021 12:27:54
+
+
+02.09.2021 12:28:54 - Ok its time to Backup. Trying to Backup.
+02.09.2021 12:28:54 - Backup is Already busy.
+02.09.2021 12:29:35 - Auto Backup Disabled at 9.02.2021 12:29:35
+
+
+02.09.2021 12:29:59 - Program Exit
+
+
+02.09.2021 12:30:24 - Program Started
+02.09.2021 12:30:41 - Program Started
+02.09.2021 12:32:02 - Program Started
+02.09.2021 12:32:06 - FTP Enabled.
+
+02.09.2021 12:32:07 - DB is authanticated.
+
+02.09.2021 12:32:48 - Auto Backup Enabled at 9.02.2021 12:32:48
+
+
+02.09.2021 12:33:47 - Auto Backup Disabled at 9.02.2021 12:33:47
+
+
+02.09.2021 12:33:49 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.09.2021 12:33:50 - DB 'mbd' is selected for backup CHECKED
+
+02.09.2021 12:33:51 - DB 'ReportServer$STDSERVER' is selected for backup CHECKED
+
+02.09.2021 12:33:52 - DB 'ReportServer$STDSERVERTempDB' is selected for backup CHECKED
+
+02.09.2021 12:33:53 - Selected DB's: LOGO_DB,mbd,ReportServer$STDSERVER,ReportServer$STDSERVERTempDB
+02.09.2021 12:34:13 - Auto Backup Enabled at 9.02.2021 12:34:13
+
+
+02.09.2021 12:35:13 - Ok its time to Backup. Trying to Backup.
+02.09.2021 12:35:24 - Backup has been completed successfuly of '4'DB. Total DB's to been backed up are '4'.
+02.09.2021 12:35:27 - Backup has been completed successfuly of '3'DB. Total DB's to been backed up are '4'.
+02.09.2021 12:35:30 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '4'.
+02.09.2021 12:35:33 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '4'.
+02.09.2021 12:35:33 - Backup Task Completed!
+
+
+02.09.2021 12:36:10 - Auto Backup Disabled at 9.02.2021 12:36:10
+
+
+02.09.2021 12:48:55 - Program Exit
+
+
+02.09.2021 12:51:49 - Program Started
+02.09.2021 12:51:53 - FTP Enabled.
+
+02.09.2021 12:51:53 - DB is authanticated.
+
+02.09.2021 12:52:07 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.09.2021 12:52:07 - DB 'mbd' is selected for backup CHECKED
+
+02.09.2021 12:52:08 - DB 'ReportServer$STDSERVER' is selected for backup CHECKED
+
+02.09.2021 12:52:09 - DB 'ReportServer$STDSERVERTempDB' is selected for backup CHECKED
+
+02.09.2021 12:52:10 - Selected DB's: LOGO_DB,mbd,ReportServer$STDSERVER,ReportServer$STDSERVERTempDB
+02.09.2021 12:52:22 - DB is authanticated.
+
+02.09.2021 12:52:32 - Selected DB's:
+02.09.2021 12:52:41 - Auto Backup Enabled at 9.02.2021 12:52:41
+
+
+02.09.2021 12:53:33 - Auto Backup Disabled at 9.02.2021 12:53:33
+
+
+02.09.2021 12:53:36 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.09.2021 12:53:37 - DB 'mbd' is selected for backup CHECKED
+
+02.09.2021 12:53:38 - DB 'ReportServer$STDSERVER' is selected for backup CHECKED
+
+02.09.2021 12:53:39 - DB 'ReportServer$STDSERVERTempDB' is selected for backup CHECKED
+
+02.09.2021 12:53:40 - Selected DB's: LOGO_DB,mbd,ReportServer$STDSERVER,ReportServer$STDSERVERTempDB
+02.09.2021 12:53:43 - DB is authanticated.
+
+02.09.2021 12:53:45 - FTP Auth success.
+
+02.09.2021 12:53:48 - Program Exit
+
+
+02.09.2021 12:53:54 - Program Started
+02.09.2021 12:53:57 - FTP Enabled.
+
+02.09.2021 12:53:57 - DB is authanticated.
+
+02.09.2021 12:54:11 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.09.2021 12:54:12 - DB 'mbd' is selected for backup CHECKED
+
+02.09.2021 12:54:13 - DB 'ReportServer$STDSERVER' is selected for backup CHECKED
+
+02.09.2021 12:54:14 - DB 'ReportServer$STDSERVERTempDB' is selected for backup CHECKED
+
+02.09.2021 12:54:15 - Selected DB's: LOGO_DB,mbd,ReportServer$STDSERVER,ReportServer$STDSERVERTempDB
+02.09.2021 12:54:25 - Auto Backup Enabled at 9.02.2021 12:54:25
+
+
+02.09.2021 12:55:25 - Ok its time to Backup. Trying to Backup.
+02.09.2021 12:55:35 - Backup has been completed successfuly of '4'DB. Total DB's to been backed up are '4'.
+02.09.2021 12:55:38 - Backup has been completed successfuly of '3'DB. Total DB's to been backed up are '4'.
+02.09.2021 12:55:41 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '4'.
+02.09.2021 12:55:45 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '4'.
+02.09.2021 12:55:45 - Backup Task Completed!
+
+
+02.09.2021 12:56:05 - Auto Backup Disabled at 9.02.2021 12:56:05
+
+
+02.09.2021 13:40:11 - Program Exit
+
+
+02.09.2021 14:01:10 - Program Started
+02.09.2021 14:01:56 - FTP Enabled.
+
+02.09.2021 14:02:08 - Program Started
+02.09.2021 14:02:09 - FTP Enabled.
+
+02.09.2021 14:05:41 - FTP Auth success.
+
+02.09.2021 14:06:29 - Login failed for user 'sa'.
+
+02.09.2021 14:08:56 - DB is authanticated.
+
+02.09.2021 14:09:04 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.09.2021 14:09:05 - DB 'UYUM' is selected for backup CHECKED
+
+02.09.2021 14:09:05 - DB 'UYUM_1_1_1' is selected for backup CHECKED
+
+02.09.2021 14:09:06 - DB 'UYUM_1_1_2' is selected for backup CHECKED
+
+02.09.2021 14:09:06 - DB 'UYUM_1_3_1' is selected for backup CHECKED
+
+02.09.2021 14:09:08 - DB 'WORKNET' is selected for backup CHECKED
+
+02.09.2021 14:09:10 - Selected DB's: LOGO_DB,UYUM,UYUM_1_1_1,UYUM_1_1_2,UYUM_1_3_1,WORKNET
+02.09.2021 14:09:18 - Local Backup Path has been set to 'E:\sqlyedekprogramı'
+02.09.2021 14:09:30 - Auto Backup Enabled at 9.2.2021 14:09:30
+
+
+02.09.2021 14:10:30 - Ok its time to Backup. Trying to Backup.
+02.09.2021 14:11:54 - Backup has been completed successfuly of '6'DB. Total DB's to been backed up are '6'.
+02.09.2021 14:12:51 - Auto Backup Enabled at 9.2.2021 14:12:51
+
+
+02.09.2021 14:13:03 - Backup has been completed successfuly of '5'DB. Total DB's to been backed up are '6'.
+02.09.2021 14:13:09 - Backup has been completed successfuly of '4'DB. Total DB's to been backed up are '6'.
+02.09.2021 14:13:13 - Backup has been completed successfuly of '3'DB. Total DB's to been backed up are '6'.
+02.09.2021 14:13:18 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '6'.
+02.09.2021 14:13:20 - Auto Backup Disabled at 9.2.2021 14:13:20
+
+
+02.09.2021 14:13:21 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '6'.
+02.09.2021 14:13:21 - Backup Task Completed!
+
+
+02.09.2021 14:14:13 - Auto Backup Disabled at 9.2.2021 14:14:13
+
+
+02.09.2021 14:14:50 - Auto Backup Enabled at 9.2.2021 14:14:50
+
+
+02.09.2021 14:14:58 - Auto Backup Disabled at 9.2.2021 14:14:58
+
+
+02.09.2021 14:15:04 - Auto Backup Enabled at 9.2.2021 14:15:04
+
+
+02.09.2021 14:20:04 - Ok its time to Backup. Trying to Backup.
+02.09.2021 14:21:21 - Backup has been completed successfuly of '6'DB. Total DB's to been backed up are '6'.
+02.09.2021 14:22:30 - Backup has been completed successfuly of '5'DB. Total DB's to been backed up are '6'.
+02.09.2021 14:22:37 - Backup has been completed successfuly of '4'DB. Total DB's to been backed up are '6'.
+02.09.2021 14:22:42 - Backup has been completed successfuly of '3'DB. Total DB's to been backed up are '6'.
+02.09.2021 14:22:47 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '6'.
+02.09.2021 14:22:50 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '6'.
+02.09.2021 14:22:50 - Backup Task Completed!
+
+
+02.09.2021 14:23:14 - Auto Backup Disabled at 9.2.2021 14:23:14
+
+
+02.09.2021 14:23:16 - Program Exit
+
+
+02.09.2021 14:23:47 - Program Started
+02.09.2021 14:23:51 - FTP Enabled.
+
+02.09.2021 14:24:17 - Program Started
+02.09.2021 14:24:19 - FTP Enabled.
+
+02.09.2021 14:25:51 - DB is authanticated.
+
+02.09.2021 14:26:43 - FTP Auth success.
+
+02.09.2021 14:26:47 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.09.2021 14:26:48 - DB 'UYUM' is selected for backup CHECKED
+
+02.09.2021 14:26:48 - DB 'UYUM_1_1_1' is selected for backup CHECKED
+
+02.09.2021 14:26:49 - DB 'UYUM_1_1_2' is selected for backup CHECKED
+
+02.09.2021 14:26:50 - DB 'UYUM_1_3_1' is selected for backup CHECKED
+
+02.09.2021 14:26:50 - Selected DB's: LOGO_DB,UYUM,UYUM_1_1_1,UYUM_1_1_2,UYUM_1_3_1
+02.09.2021 14:27:08 - Local Backup Path has been set to 'E:\sqlyedekprogramı'
+02.09.2021 14:27:13 - DB is authanticated.
+
+02.09.2021 14:27:15 - FTP Auth success.
+
+02.09.2021 14:27:17 - DB is authanticated.
+
+02.09.2021 14:27:32 - Auto Backup Enabled at 9.2.2021 14:27:32
+
+
+02.09.2021 14:27:36 - Auto Backup Disabled at 9.2.2021 14:27:36
+
+
+02.09.2021 14:27:53 - Auto Backup Enabled at 9.2.2021 14:27:53
+
+
+02.09.2021 14:53:01 - DB is authanticated.
+
+02.09.2021 14:53:46 - Program Exit
+
+
+02.09.2021 14:54:05 - Program Started
+02.09.2021 14:54:07 - FTP Enabled.
+
+02.09.2021 14:54:07 - DB is authanticated.
+
+02.09.2021 14:54:34 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.09.2021 14:54:35 - DB 'UYUM' is selected for backup CHECKED
+
+02.09.2021 14:54:35 - DB 'UYUM_1_1_1' is selected for backup CHECKED
+
+02.09.2021 14:54:36 - DB 'UYUM_1_1_2' is selected for backup CHECKED
+
+02.09.2021 14:54:37 - DB 'UYUM_1_3_1' is selected for backup CHECKED
+
+02.09.2021 14:54:38 - DB 'WORKNET' is selected for backup CHECKED
+
+02.09.2021 14:54:39 - Selected DB's: LOGO_DB,UYUM,UYUM_1_1_1,UYUM_1_1_2,UYUM_1_3_1,WORKNET
+02.09.2021 14:54:42 - DB is authanticated.
+
+02.09.2021 14:54:43 - FTP Auth success.
+
+02.09.2021 14:54:47 - DB is authanticated.
+
+02.09.2021 14:54:56 - Local Backup Path has been set to 'E:\sqlyedekprogramı'
+02.09.2021 14:55:00 - DB is authanticated.
+
+02.09.2021 14:55:05 - FTP Auth success.
+
+02.09.2021 14:55:13 - DB is authanticated.
+
+02.09.2021 14:55:27 - Auto Backup Enabled at 9.2.2021 14:55:27
+
+
+02.10.2021 14:15:27 - Ok its time to Backup. Trying to Backup.
+02.10.2021 14:15:27 - Backup Task Completed!
+
+
+02.10.2021 17:03:49 - Program Exit
+
+
+02.10.2021 17:05:44 - Program Started
+02.10.2021 17:05:47 - FTP Enabled.
+
+02.10.2021 17:05:47 - DB is authanticated.
+
+02.10.2021 17:06:17 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.10.2021 17:06:17 - DB 'UYUM' is selected for backup CHECKED
+
+02.10.2021 17:06:18 - DB 'UYUM_1_1_1' is selected for backup CHECKED
+
+02.10.2021 17:06:18 - DB 'UYUM_1_1_2' is selected for backup CHECKED
+
+02.10.2021 17:06:19 - DB 'UYUM_1_3_1' is selected for backup CHECKED
+
+02.10.2021 17:06:21 - DB 'WORKNET' is selected for backup CHECKED
+
+02.10.2021 17:06:23 - Selected DB's: LOGO_DB,UYUM,UYUM_1_1_1,UYUM_1_1_2,UYUM_1_3_1,WORKNET
+02.10.2021 17:06:27 - Program Exit
+
+
+02.10.2021 17:15:58 - Program Started
+02.10.2021 17:16:01 - FTP Enabled.
+
+02.10.2021 17:16:02 - DB is authanticated.
+
+02.10.2021 17:16:08 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.10.2021 17:16:09 - DB 'UYUM' is selected for backup CHECKED
+
+02.10.2021 17:16:09 - DB 'UYUM_1_1_1' is selected for backup CHECKED
+
+02.10.2021 17:16:10 - DB 'UYUM_1_1_2' is selected for backup CHECKED
+
+02.10.2021 17:16:11 - DB 'UYUM_1_3_1' is selected for backup CHECKED
+
+02.10.2021 17:16:12 - DB 'WORKNET' is selected for backup CHECKED
+
+02.10.2021 17:16:13 - Selected DB's: LOGO_DB,UYUM,UYUM_1_1_1,UYUM_1_1_2,UYUM_1_3_1,WORKNET
+02.10.2021 17:16:27 - Local Backup Path has been set to 'E:\sqlyedekprogramı'
+02.10.2021 17:16:36 - Ok its time to Backup. Trying to Backup.
+02.10.2021 17:17:57 - Backup has been completed successfuly of '6'DB. Total DB's to been backed up are '6'.
+02.10.2021 17:19:07 - Backup has been completed successfuly of '5'DB. Total DB's to been backed up are '6'.
+02.10.2021 17:19:14 - Backup has been completed successfuly of '4'DB. Total DB's to been backed up are '6'.
+02.10.2021 17:19:18 - Backup has been completed successfuly of '3'DB. Total DB's to been backed up are '6'.
+02.10.2021 17:19:23 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '6'.
+02.10.2021 17:19:25 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '6'.
+02.10.2021 17:19:25 - Backup Task Completed!
+
+
+02.10.2021 17:19:26 - Ok its time to Backup. Trying to Backup.
+02.10.2021 17:20:42 - DB is authanticated.
+
+02.10.2021 17:20:44 - FTP Auth success.
+
+02.10.2021 17:20:47 - DB is authanticated.
+
+02.10.2021 17:20:53 - Backup has been completed successfuly of '6'DB. Total DB's to been backed up are '0'.
+02.10.2021 17:21:12 - Program Started
+02.10.2021 17:21:15 - FTP Enabled.
+
+02.10.2021 17:21:15 - DB is authanticated.
+
+02.10.2021 17:21:35 - Selected DB's:
+02.10.2021 17:21:42 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.10.2021 17:21:43 - DB 'UYUM' is selected for backup CHECKED
+
+02.10.2021 17:21:44 - DB 'UYUM_1_1_1' is selected for backup CHECKED
+
+02.10.2021 17:21:44 - DB 'UYUM_1_1_2' is selected for backup CHECKED
+
+02.10.2021 17:21:45 - DB 'UYUM_1_3_1' is selected for backup CHECKED
+
+02.10.2021 17:21:47 - DB 'WORKNET' is selected for backup CHECKED
+
+02.10.2021 17:21:48 - Selected DB's: LOGO_DB,UYUM,UYUM_1_1_1,UYUM_1_1_2,UYUM_1_3_1,WORKNET
+02.10.2021 17:21:57 - Local Backup Path has been set to 'E:\sqlyedekprogramı'
+02.10.2021 17:22:18 - Auto Backup Enabled at 10.2.2021 17:22:18
+
+
+02.11.2021 16:42:18 - Ok its time to Backup. Trying to Backup.
+02.11.2021 16:43:40 - Backup has been completed successfuly of '6'DB. Total DB's to been backed up are '6'.
+02.11.2021 16:44:54 - Backup has been completed successfuly of '5'DB. Total DB's to been backed up are '6'.
+02.11.2021 16:45:03 - Backup has been completed successfuly of '4'DB. Total DB's to been backed up are '6'.
+02.11.2021 16:45:09 - Backup has been completed successfuly of '3'DB. Total DB's to been backed up are '6'.
+02.11.2021 16:45:15 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '6'.
+02.11.2021 16:45:18 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '6'.
+02.11.2021 16:45:18 - Backup Task Completed!
+
+
+02.11.2021 17:03:13 - Program Started
+02.11.2021 17:03:16 - FTP Enabled.
+
+02.11.2021 17:03:16 - DB is authanticated.
+
+02.11.2021 17:03:20 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.11.2021 17:03:21 - DB 'UYUM' is selected for backup CHECKED
+
+02.11.2021 17:03:21 - DB 'UYUM_1_1_1' is selected for backup CHECKED
+
+02.11.2021 17:03:22 - DB 'UYUM_1_1_2' is selected for backup CHECKED
+
+02.11.2021 17:03:22 - DB 'UYUM_1_3_1' is selected for backup CHECKED
+
+02.11.2021 17:03:23 - DB 'WORKNET' is selected for backup CHECKED
+
+02.11.2021 17:03:24 - Selected DB's: LOGO_DB,UYUM,UYUM_1_1_1,UYUM_1_1_2,UYUM_1_3_1,WORKNET
+02.11.2021 17:03:33 - Local Backup Path has been set to 'E:\sqlyedekprogramı'
+02.11.2021 17:03:49 - FTP Auth success.
+
+02.11.2021 17:03:51 - DB is authanticated.
+
+02.11.2021 17:04:01 - Auto Backup Enabled at 11.2.2021 17:04:01
+
+
+02.12.2021 10:03:59 - Program Exit
+
+
+02.15.2021 15:03:18 - Program Started
+02.15.2021 15:03:20 - FTP Enabled.
+
+02.15.2021 15:04:10 - Program Started
+02.15.2021 15:04:13 - FTP Enabled.
+
+02.15.2021 15:04:13 - DB is authanticated.
+
+02.15.2021 15:04:29 - Program Exit
+
+
+02.15.2021 15:05:23 - Program Started
+02.15.2021 15:05:31 - FTP Enabled.
+
+02.15.2021 15:05:33 - DB is authanticated.
+
+02.15.2021 15:06:11 - Auto Backup enabled at 15.02.2021 15:06:11
+
+
+02.15.2021 15:06:15 - Auto Backup Disabled at 15.02.2021 15:06:15
+
+
+02.15.2021 15:06:21 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 15:06:22 - Selected DB's: mbd
+02.15.2021 15:06:50 - Program Started
+02.15.2021 15:07:54 - Program Started
+02.15.2021 15:07:56 - FTP Enabled.
+
+02.15.2021 15:07:56 - DB is authanticated.
+
+02.15.2021 15:08:55 - Program Exit
+
+
+02.15.2021 15:09:11 - Program Started
+02.15.2021 15:09:13 - FTP Enabled.
+
+02.15.2021 15:09:14 - DB is authanticated.
+
+02.15.2021 15:10:06 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 15:10:07 - Selected DB's: mbd
+02.15.2021 15:10:17 - Auto Backup enabled at 15.02.2021 15:10:17
+
+
+02.15.2021 15:12:22 - Program Started
+02.15.2021 15:12:25 - FTP Enabled.
+
+02.15.2021 15:12:25 - DB is authanticated.
+
+02.15.2021 15:12:49 - Auto Backup enabled at 15.02.2021 15:12:49
+
+
+02.15.2021 15:13:21 - Backup Task Completed!
+
+
+02.15.2021 15:13:22 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:22 - Backup Task Completed!
+
+
+02.15.2021 15:13:23 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:23 - Backup Task Completed!
+
+
+02.15.2021 15:13:24 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:24 - Backup Task Completed!
+
+
+02.15.2021 15:13:25 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:25 - Backup Task Completed!
+
+
+02.15.2021 15:13:26 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:26 - Backup Task Completed!
+
+
+02.15.2021 15:13:27 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:27 - Backup Task Completed!
+
+
+02.15.2021 15:13:28 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:28 - Backup Task Completed!
+
+
+02.15.2021 15:13:29 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:29 - Backup Task Completed!
+
+
+02.15.2021 15:13:30 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:30 - Backup Task Completed!
+
+
+02.15.2021 15:13:31 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:31 - Backup Task Completed!
+
+
+02.15.2021 15:13:32 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:32 - Backup Task Completed!
+
+
+02.15.2021 15:13:33 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:33 - Backup Task Completed!
+
+
+02.15.2021 15:13:34 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:34 - Backup Task Completed!
+
+
+02.15.2021 15:13:35 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:35 - Backup Task Completed!
+
+
+02.15.2021 15:13:36 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:36 - Backup Task Completed!
+
+
+02.15.2021 15:13:37 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:37 - Backup Task Completed!
+
+
+02.15.2021 15:13:38 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:13:38 - Backup Task Completed!
+
+
+02.15.2021 15:13:38 - Program Exit
+
+
+02.15.2021 15:14:26 - Program Started
+02.15.2021 15:14:29 - FTP Enabled.
+
+02.15.2021 15:14:30 - DB is authanticated.
+
+02.15.2021 15:14:39 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 15:14:41 - Selected DB's: mbd
+02.15.2021 15:15:03 - Program Exit
+
+
+02.15.2021 15:15:09 - Program Started
+02.15.2021 15:15:24 - Program Started
+02.15.2021 15:15:26 - FTP Enabled.
+
+02.15.2021 15:15:26 - DB is authanticated.
+
+02.15.2021 15:15:46 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 15:15:47 - DB 'ReportServer$STDSERVER' is selected for backup CHECKED
+
+02.15.2021 15:15:49 - Selected DB's: mbd,ReportServer$STDSERVER
+02.15.2021 15:16:34 - Auto Backup enabled at 15.02.2021 15:16:34
+
+
+02.15.2021 15:17:09 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '2'.
+02.15.2021 15:17:13 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '2'.
+02.15.2021 15:17:13 - Backup Task Completed!
+
+
+02.15.2021 15:17:14 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:18:45 - Program Started
+02.15.2021 15:18:48 - FTP Enabled.
+
+02.15.2021 15:18:48 - DB is authanticated.
+
+02.15.2021 15:18:59 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 15:18:59 - Selected DB's: mbd
+02.15.2021 15:19:21 - Auto Backup enabled at 15.02.2021 15:19:21
+
+
+02.15.2021 15:20:33 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '1'.
+02.15.2021 15:20:33 - Backup Task Completed!
+
+
+02.15.2021 15:20:34 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:31:05 - Program Started
+02.15.2021 15:31:08 - Program Exit
+
+
+02.15.2021 15:32:01 - Program Started
+02.15.2021 15:32:04 - FTP Enabled.
+
+02.15.2021 15:32:04 - DB is authanticated.
+
+02.15.2021 15:32:12 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 15:32:13 - Selected DB's: mbd
+02.15.2021 15:32:33 - Auto Backup enabled at 15.02.2021 15:32:33
+
+
+02.15.2021 15:33:37 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:33:44 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '1'.
+02.15.2021 15:33:44 - Backup Task Completed!
+
+
+02.15.2021 15:33:45 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:34:11 - Program Started
+02.15.2021 15:34:12 - Program Exit
+
+
+02.15.2021 15:34:53 - Program Started
+02.15.2021 15:34:56 - FTP Enabled.
+
+02.15.2021 15:34:56 - DB is authanticated.
+
+02.15.2021 15:35:02 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 15:35:04 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.15.2021 15:35:05 - Selected DB's: LOGO_DB,mbd
+02.15.2021 15:35:09 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:36:33 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '2'.
+02.15.2021 15:36:41 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '2'.
+02.15.2021 15:36:41 - Backup Task Completed!
+
+
+02.15.2021 15:36:42 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:37:56 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '2'.
+02.15.2021 15:43:35 - Program Started
+02.15.2021 15:43:37 - FTP Enabled.
+
+02.15.2021 15:43:37 - DB is authanticated.
+
+02.15.2021 15:43:45 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 15:43:47 - DB 'ReportServer$STDSERVER' is selected for backup CHECKED
+
+02.15.2021 15:43:48 - Selected DB's: mbd,ReportServer$STDSERVER
+02.15.2021 15:44:14 - Auto Backup enabled at 15.02.2021 15:44:14
+
+
+02.15.2021 15:45:18 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:45:22 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '2'.
+02.15.2021 15:45:25 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '2'.
+02.15.2021 15:45:25 - Backup Task Completed!
+
+
+02.15.2021 15:45:26 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:53:23 - Program Started
+02.15.2021 15:53:25 - Program Exit
+
+
+02.15.2021 15:55:06 - Program Started
+02.15.2021 15:55:10 - FTP Enabled.
+
+02.15.2021 15:55:10 - DB is authanticated.
+
+02.15.2021 15:55:26 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 15:55:27 - DB 'mbd' is selected for backup UNCHECKED
+
+02.15.2021 15:55:27 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 15:55:28 - DB 'mbd' is selected for backup UNCHECKED
+
+02.15.2021 15:55:28 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 15:55:30 - Selected DB's: mbd
+02.15.2021 15:57:50 - Auto Backup enabled at 15.02.2021 15:57:50
+
+
+02.15.2021 15:59:26 - Ok its time to Backup. Trying to Backup.
+02.15.2021 15:59:29 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '1'.
+02.15.2021 15:59:29 - Backup Task Completed!
+
+
+02.15.2021 15:59:30 - Ok its time to Backup. Trying to Backup.
+02.15.2021 16:08:26 - Program Started
+02.15.2021 16:08:29 - FTP Enabled.
+
+02.15.2021 16:08:29 - DB is authanticated.
+
+02.15.2021 16:09:20 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 16:09:21 - DB 'ReportServer$STDSERVER' is selected for backup CHECKED
+
+02.15.2021 16:09:22 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.15.2021 16:09:24 - Selected DB's: LOGO_DB,mbd,ReportServer$STDSERVER
+02.15.2021 16:09:30 - Auto Backup enabled at 15.02.2021 16:09:30
+
+
+02.15.2021 16:10:29 - Ok its time to Backup. Trying to Backup.
+02.15.2021 16:11:36 - Backup has been completed successfuly of '3'DB. Total DB's to been backed up are '3'.
+02.15.2021 16:11:39 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '3'.
+02.15.2021 16:11:43 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '3'.
+02.15.2021 16:11:43 - Backup Task Completed!
+
+
+02.15.2021 16:11:44 - Ok its time to Backup. Trying to Backup.
+02.15.2021 16:12:50 - Backup has been completed successfuly of '3'DB. Total DB's to been backed up are '3'.
+02.15.2021 16:12:53 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '3'.
+02.15.2021 16:12:56 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '3'.
+02.15.2021 16:12:56 - Backup Task Completed!
+
+
+02.15.2021 16:12:57 - Ok its time to Backup. Trying to Backup.
+02.15.2021 16:14:03 - Backup has been completed successfuly of '3'DB. Total DB's to been backed up are '3'.
+02.15.2021 16:14:06 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '3'.
+02.15.2021 16:14:10 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '3'.
+02.15.2021 16:14:10 - Backup Task Completed!
+
+
+02.15.2021 16:14:11 - Ok its time to Backup. Trying to Backup.
+02.15.2021 16:14:34 - Auto Backup enabled at 15.02.2021 16:14:34
+
+
+02.15.2021 16:14:35 - Program Exit
+
+
+02.15.2021 16:16:59 - Program Started
+02.15.2021 16:17:03 - FTP Enabled.
+
+02.15.2021 16:17:03 - DB is authanticated.
+
+02.15.2021 16:17:07 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 16:17:09 - Selected DB's: mbd
+02.15.2021 16:17:48 - Program Exit
+
+
+02.15.2021 16:31:22 - Program Started
+02.15.2021 16:31:25 - FTP Enabled.
+
+02.15.2021 16:31:25 - DB is authanticated.
+
+02.15.2021 16:31:53 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 16:31:54 - Selected DB's: mbd
+02.15.2021 16:32:19 - Auto Backup enabled at 15.02.2021 16:32:19
+
+
+02.15.2021 16:33:18 - Ok its time to Backup. Trying to Backup.
+02.15.2021 16:33:22 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '1'.
+02.15.2021 16:33:22 - Backup Task Completed!
+
+
+02.15.2021 16:33:23 - Ok its time to Backup. Trying to Backup.
+02.15.2021 16:33:37 - Program Started
+02.15.2021 16:33:39 - Program Exit
+
+
+02.15.2021 16:34:24 - Program Started
+02.15.2021 16:34:25 - Program Exit
+
+
+02.15.2021 16:39:54 - Program Started
+02.15.2021 16:39:57 - FTP Enabled.
+
+02.15.2021 16:39:57 - DB is authanticated.
+
+02.15.2021 16:40:06 - DB 'mbd' is selected for backup CHECKED
+
+02.15.2021 16:40:08 - Selected DB's: mbd
+02.15.2021 16:40:35 - Auto Backup enabled at 15.02.2021 16:40:35
+
+
+02.15.2021 16:41:34 - Ok its time to Backup. Trying to Backup.
+02.15.2021 16:41:38 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '1'.
+02.15.2021 16:43:43 - Program Started
+02.15.2021 16:43:45 - Program Exit
+
+
+02.16.2021 10:15:38 - Program Started
+02.16.2021 10:15:45 - FTP Enabled.
+
+02.16.2021 10:15:45 - DB is authanticated.
+
+02.16.2021 10:15:53 - DB 'mbd' is selected for backup CHECKED
+
+02.16.2021 10:15:54 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.16.2021 10:15:55 - Selected DB's: LOGO_DB,mbd
+02.16.2021 10:16:37 - Auto Backup enabled at 16.02.2021 10:16:37
+
+
+02.16.2021 10:17:36 - Ok its time to Backup. Trying to Backup.
+02.16.2021 10:18:44 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '2'.
+02.16.2021 10:18:48 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '2'.
+02.16.2021 10:18:48 - Backup Task Completed!
+
+
+02.16.2021 10:50:01 - Auto Backup Disabled at 16.02.2021 10:50:01
+
+
+02.16.2021 10:50:05 - Program Exit
+
+
+02.16.2021 11:07:22 - Program Started
+02.16.2021 11:08:44 - Program Started
+02.16.2021 11:11:50 - Program Started
+02.16.2021 11:15:05 - Program Started
+02.16.2021 11:15:51 - Program Exit
+
+
+02.16.2021 11:16:22 - Program Started
+02.16.2021 11:16:28 - Program Exit
+
+
+02.16.2021 11:18:57 - Program Started
+02.16.2021 11:21:33 - Program Started
+02.16.2021 11:21:37 - Program Exit
+
+
+02.16.2021 11:22:21 - Program Started
+02.16.2021 11:23:27 - Program Started
+02.16.2021 11:23:28 - Program Exit
+
+
+02.16.2021 11:23:37 - Program Started
+02.16.2021 11:27:51 - Program Started
+02.16.2021 11:28:09 - Program Exit
+
+
+02.16.2021 11:28:18 - Program Started
+02.16.2021 11:28:19 - Program Exit
+
+
+02.16.2021 11:28:39 - Program Started
+02.16.2021 11:28:54 - Program Exit
+
+
+02.16.2021 11:31:03 - Program Started
+02.16.2021 11:31:06 - Program Exit
+
+
+02.16.2021 11:31:57 - Program Started
+02.16.2021 11:58:10 - Program Started
+02.16.2021 11:58:11 - Program Exit
+
+
+02.16.2021 11:58:29 - Program Started
+02.16.2021 11:58:33 - FTP Enabled.
+
+02.16.2021 11:58:33 - DB is authanticated.
+
+02.16.2021 11:59:44 - Program Started
+02.16.2021 11:59:47 - FTP Enabled.
+
+02.16.2021 11:59:47 - DB is authanticated.
+
+02.16.2021 12:02:11 - Program Started
+02.16.2021 12:02:15 - FTP Enabled.
+
+02.16.2021 12:02:15 - DB is authanticated.
+
+02.16.2021 12:05:28 - Program Started
+02.16.2021 12:06:38 - FTP Enabled.
+
+02.16.2021 12:06:38 - DB is authanticated.
+
+02.16.2021 12:07:28 - Program Exit
+
+
+02.16.2021 12:07:33 - Program Started
+02.16.2021 12:07:36 - FTP Enabled.
+
+02.16.2021 12:07:36 - DB is authanticated.
+
+02.16.2021 12:09:57 - Program Started
+02.16.2021 12:10:32 - FTP Enabled.
+
+02.16.2021 12:10:32 - DB is authanticated.
+
+02.16.2021 12:15:54 - Program Started
+02.16.2021 12:15:56 - FTP Enabled.
+
+02.16.2021 12:15:56 - DB is authanticated.
+
+02.16.2021 12:16:02 - DB is authanticated.
+
+02.16.2021 12:54:32 - Program Started
+02.16.2021 12:54:47 - FTP Enabled.
+
+02.16.2021 12:54:47 - DB is authanticated.
+
+02.16.2021 13:19:48 - Program Started
+02.16.2021 13:19:50 - FTP Enabled.
+
+02.16.2021 13:19:50 - DB is authanticated.
+
+02.16.2021 13:20:40 - Program Exit
+
+
+02.16.2021 13:20:57 - Program Started
+02.16.2021 13:20:59 - FTP Enabled.
+
+02.16.2021 13:20:59 - DB is authanticated.
+
+02.16.2021 13:21:22 - Program Exit
+
+
+02.16.2021 13:22:09 - Program Started
+02.16.2021 13:22:11 - FTP Enabled.
+
+02.16.2021 13:22:11 - DB is authanticated.
+
+02.16.2021 13:22:26 - Program Exit
+
+
+02.16.2021 13:23:38 - Program Started
+02.16.2021 13:23:40 - FTP Enabled.
+
+02.16.2021 13:23:40 - DB is authanticated.
+
+02.16.2021 13:24:43 - Program Started
+02.16.2021 13:25:20 - FTP Enabled.
+
+02.16.2021 13:25:20 - DB is authanticated.
+
+02.16.2021 14:34:47 - Program Started
+02.16.2021 14:34:51 - FTP Enabled.
+
+02.16.2021 14:34:51 - DB is authanticated.
+
+02.16.2021 14:35:22 - Program Started
+02.16.2021 14:35:26 - FTP Enabled.
+
+02.16.2021 14:35:26 - DB is authanticated.
+
+02.16.2021 14:36:24 - Program Started
+02.16.2021 14:36:30 - FTP Enabled.
+
+02.16.2021 14:36:30 - DB is authanticated.
+
+02.16.2021 14:37:23 - Program Exit
+
+
+02.16.2021 14:37:35 - Program Started
+02.16.2021 14:37:38 - FTP Enabled.
+
+02.16.2021 14:37:38 - DB is authanticated.
+
+02.16.2021 14:38:00 - Program Exit
+
+
+02.16.2021 14:46:58 - Program Started
+02.16.2021 14:47:02 - Program Exit
+
+
+02.16.2021 14:47:30 - Program Started
+02.16.2021 14:47:34 - FTP Enabled.
+
+02.16.2021 14:47:34 - DB is authanticated.
+
+02.16.2021 14:47:51 - Program Exit
+
+
+02.16.2021 14:48:11 - Program Started
+02.16.2021 14:48:13 - FTP Enabled.
+
+02.16.2021 14:48:13 - DB is authanticated.
+
+02.16.2021 14:48:31 - Program Started
+02.16.2021 14:48:36 - FTP Enabled.
+
+02.16.2021 14:48:36 - DB is authanticated.
+
+02.16.2021 14:48:51 - Program Started
+02.16.2021 14:48:59 - FTP Enabled.
+
+02.16.2021 14:48:59 - DB is authanticated.
+
+02.16.2021 14:49:03 - DB is authanticated.
+
+02.16.2021 14:50:28 - Program Exit
+
+
+02.16.2021 14:52:55 - Program Started
+02.16.2021 14:52:59 - FTP Enabled.
+
+02.16.2021 14:52:59 - DB is authanticated.
+
+02.16.2021 14:55:32 - Program Started
+02.16.2021 14:55:34 - FTP Enabled.
+
+02.16.2021 14:55:34 - DB is authanticated.
+
+02.16.2021 14:56:40 - Program Started
+02.16.2021 14:56:43 - FTP Enabled.
+
+02.16.2021 14:56:43 - DB is authanticated.
+
+02.16.2021 15:01:18 - Program Started
+02.16.2021 15:01:20 - FTP Enabled.
+
+02.16.2021 15:01:21 - DB is authanticated.
+
+02.16.2021 15:03:14 - Program Started
+02.16.2021 15:03:17 - FTP Enabled.
+
+02.16.2021 15:03:17 - DB is authanticated.
+
+02.16.2021 15:17:32 - Program Started
+02.16.2021 15:17:34 - FTP Enabled.
+
+02.16.2021 15:17:34 - DB is authanticated.
+
+02.16.2021 15:18:48 - Program Started
+02.16.2021 15:18:55 - FTP Enabled.
+
+02.16.2021 15:18:56 - DB is authanticated.
+
+02.16.2021 15:19:59 - Program Started
+02.16.2021 15:20:03 - FTP Enabled.
+
+02.16.2021 15:20:03 - DB is authanticated.
+
+02.16.2021 15:20:40 - Program Exit
+
+
+02.16.2021 15:20:50 - Program Started
+02.16.2021 15:20:53 - FTP Enabled.
+
+02.16.2021 15:20:54 - DB is authanticated.
+
+02.16.2021 15:23:19 - Program Started
+02.16.2021 15:23:22 - FTP Enabled.
+
+02.16.2021 15:23:22 - DB is authanticated.
+
+02.16.2021 15:24:04 - Program Started
+02.16.2021 15:24:07 - FTP Enabled.
+
+02.16.2021 15:24:07 - DB is authanticated.
+
+02.16.2021 15:24:58 - Program Started
+02.16.2021 15:25:00 - FTP Enabled.
+
+02.16.2021 15:25:01 - DB is authanticated.
+
+02.16.2021 15:26:06 - Program Started
+02.16.2021 15:26:09 - FTP Enabled.
+
+02.16.2021 15:26:10 - DB is authanticated.
+
+02.16.2021 15:27:45 - Program Started
+02.16.2021 15:27:48 - FTP Enabled.
+
+02.16.2021 15:27:48 - DB is authanticated.
+
+02.16.2021 15:27:56 - FTP Auth success.
+
+02.16.2021 15:33:30 - Program Started
+02.16.2021 15:33:32 - FTP Enabled.
+
+02.16.2021 15:33:32 - DB is authanticated.
+
+02.16.2021 15:34:36 - Program Started
+02.16.2021 15:34:39 - FTP Enabled.
+
+02.16.2021 15:34:39 - DB is authanticated.
+
+02.16.2021 15:37:44 - Program Started
+02.16.2021 15:37:49 - FTP Enabled.
+
+02.16.2021 15:37:49 - DB is authanticated.
+
+02.16.2021 15:38:04 - Program Exit
+
+
+02.16.2021 15:38:48 - Program Started
+02.16.2021 15:38:51 - FTP Enabled.
+
+02.16.2021 15:38:51 - DB is authanticated.
+
+02.16.2021 15:49:20 - Program Started
+02.16.2021 15:49:27 - FTP Enabled.
+
+02.16.2021 15:49:27 - DB is authanticated.
+
+02.16.2021 15:51:10 - Program Started
+02.16.2021 15:51:14 - FTP Enabled.
+
+02.16.2021 15:51:14 - DB is authanticated.
+
+02.16.2021 15:52:18 - Program Started
+02.16.2021 15:52:23 - FTP Enabled.
+
+02.16.2021 15:52:23 - DB is authanticated.
+
+02.16.2021 16:09:55 - Program Started
+02.16.2021 16:09:58 - FTP Enabled.
+
+02.16.2021 16:09:58 - DB is authanticated.
+
+02.16.2021 16:19:17 - Program Started
+02.16.2021 16:19:21 - FTP Enabled.
+
+02.16.2021 16:19:21 - DB is authanticated.
+
+02.16.2021 16:20:16 - Program Started
+02.16.2021 16:20:20 - FTP Enabled.
+
+02.16.2021 16:20:20 - DB is authanticated.
+
+02.16.2021 16:21:44 - Program Started
+02.16.2021 16:21:58 - FTP Enabled.
+
+02.16.2021 16:21:58 - DB is authanticated.
+
+02.16.2021 16:23:10 - Program Started
+02.16.2021 16:23:13 - FTP Enabled.
+
+02.16.2021 16:23:14 - DB is authanticated.
+
+02.16.2021 16:32:08 - Program Started
+02.16.2021 16:32:11 - FTP Enabled.
+
+02.16.2021 16:32:11 - DB is authanticated.
+
+02.16.2021 16:36:37 - Program Started
+02.16.2021 16:36:40 - FTP Enabled.
+
+02.16.2021 16:36:40 - DB is authanticated.
+
+02.16.2021 16:38:14 - Program Started
+02.16.2021 16:38:16 - FTP Enabled.
+
+02.16.2021 16:38:16 - DB is authanticated.
+
+02.16.2021 16:40:48 - Program Started
+02.16.2021 16:40:50 - FTP Enabled.
+
+02.16.2021 16:40:50 - DB is authanticated.
+
+02.16.2021 16:44:29 - Program Started
+02.16.2021 16:44:32 - FTP Enabled.
+
+02.16.2021 16:44:32 - DB is authanticated.
+
+02.16.2021 16:46:36 - Program Exit
+
+
+02.17.2021 17:05:52 - Program Started
+02.17.2021 17:05:56 - FTP Enabled.
+
+02.17.2021 17:05:56 - DB is authanticated.
+
+02.17.2021 17:06:52 - Program Exit
+
+
+02.17.2021 17:07:04 - Program Started
+02.17.2021 17:07:07 - FTP Enabled.
+
+02.17.2021 17:07:07 - DB is authanticated.
+
+02.17.2021 17:08:00 - Program Started
+02.17.2021 17:08:03 - FTP Enabled.
+
+02.17.2021 17:08:03 - DB is authanticated.
+
+02.17.2021 17:10:43 - Program Started
+02.17.2021 17:10:46 - FTP Enabled.
+
+02.17.2021 17:10:46 - DB is authanticated.
+
+02.17.2021 17:13:32 - Program Started
+02.17.2021 17:13:36 - FTP Enabled.
+
+02.17.2021 17:13:36 - DB is authanticated.
+
+02.17.2021 17:22:11 - Program Started
+02.17.2021 17:22:17 - FTP Enabled.
+
+02.17.2021 17:22:17 - DB is authanticated.
+
+02.17.2021 17:24:41 - Program Started
+02.17.2021 17:24:43 - FTP Enabled.
+
+02.17.2021 17:24:44 - DB is authanticated.
+
+02.17.2021 17:36:39 - Program Started
+02.17.2021 17:36:42 - FTP Enabled.
+
+02.17.2021 17:36:43 - DB is authanticated.
+
+02.17.2021 17:38:36 - Program Started
+02.17.2021 17:38:39 - FTP Enabled.
+
+02.17.2021 17:38:39 - DB is authanticated.
+
+02.17.2021 17:38:56 - Program Started
+02.17.2021 17:39:00 - FTP Enabled.
+
+02.17.2021 17:39:00 - DB is authanticated.
+
+02.17.2021 17:49:07 - Program Exit
+
+
+02.17.2021 17:57:18 - Program Started
+02.17.2021 17:58:56 - Program Started
+02.17.2021 18:00:38 - Program Started
+02.17.2021 18:00:56 - Program Exit
+
+
+02.17.2021 18:01:45 - Program Started
+02.17.2021 18:06:17 - Program Exit
+
+
+02.17.2021 18:07:24 - Program Started
+02.17.2021 18:07:27 - FTP Enabled.
+
+02.17.2021 18:07:27 - DB is authanticated.
+
+02.17.2021 18:13:18 - Program Started
+02.17.2021 18:13:20 - FTP Enabled.
+
+02.17.2021 18:13:20 - DB is authanticated.
+
+02.17.2021 18:16:16 - Program Started
+02.17.2021 18:16:18 - FTP Enabled.
+
+02.17.2021 18:16:18 - DB is authanticated.
+
+02.17.2021 19:46:17 - Program Started
+02.17.2021 19:46:20 - FTP Enabled.
+
+02.17.2021 19:46:20 - DB is authanticated.
+
+02.17.2021 19:48:41 - Program Started
+02.17.2021 19:48:44 - FTP Enabled.
+
+02.17.2021 19:48:44 - DB is authanticated.
+
+02.17.2021 19:51:10 - Program Started
+02.17.2021 19:51:12 - Program Exit
+
+
+02.17.2021 19:51:28 - Program Started
+02.17.2021 19:51:32 - FTP Enabled.
+
+02.17.2021 19:51:32 - DB is authanticated.
+
+02.17.2021 19:54:05 - Program Started
+02.17.2021 19:54:07 - FTP Enabled.
+
+02.17.2021 19:54:07 - DB is authanticated.
+
+02.17.2021 19:55:05 - Program Started
+02.17.2021 19:55:08 - FTP Enabled.
+
+02.17.2021 19:55:08 - DB is authanticated.
+
+02.17.2021 20:00:26 - Program Started
+02.17.2021 20:00:29 - FTP Enabled.
+
+02.17.2021 20:00:29 - DB is authanticated.
+
+02.17.2021 20:00:38 - Program Exit
+
+
+02.17.2021 20:01:39 - Program Started
+02.17.2021 20:01:42 - FTP Enabled.
+
+02.17.2021 20:01:42 - DB is authanticated.
+
+02.17.2021 20:02:22 - Program Started
+02.17.2021 20:02:24 - Program Exit
+
+
+02.17.2021 20:02:54 - Program Started
+02.17.2021 20:02:58 - FTP Enabled.
+
+02.17.2021 20:02:58 - DB is authanticated.
+
+02.17.2021 20:05:07 - Program Started
+02.17.2021 20:05:13 - FTP Enabled.
+
+02.17.2021 20:05:13 - DB is authanticated.
+
+02.17.2021 20:09:30 - Program Started
+02.17.2021 20:09:33 - FTP Enabled.
+
+02.17.2021 20:09:33 - DB is authanticated.
+
+02.17.2021 20:11:27 - Program Started
+02.17.2021 20:11:30 - FTP Enabled.
+
+02.17.2021 20:11:31 - DB is authanticated.
+
+02.17.2021 20:13:30 - Program Started
+02.17.2021 20:13:32 - FTP Enabled.
+
+02.17.2021 20:13:32 - DB is authanticated.
+
+02.17.2021 23:07:17 - Program Started
+02.17.2021 23:07:20 - FTP Enabled.
+
+02.17.2021 23:07:20 - DB is authanticated.
+
+02.17.2021 23:11:30 - Program Started
+02.17.2021 23:11:32 - FTP Enabled.
+
+02.17.2021 23:11:32 - DB is authanticated.
+
+02.17.2021 23:13:56 - Program Started
+02.17.2021 23:13:59 - FTP Enabled.
+
+02.17.2021 23:13:59 - DB is authanticated.
+
+02.17.2021 23:16:29 - Program Started
+02.17.2021 23:16:31 - FTP Enabled.
+
+02.17.2021 23:16:31 - DB is authanticated.
+
+02.17.2021 23:34:20 - Program Started
+02.17.2021 23:34:23 - FTP Enabled.
+
+02.17.2021 23:34:24 - DB is authanticated.
+
+02.17.2021 23:47:31 - Program Started
+02.17.2021 23:47:35 - FTP Enabled.
+
+02.17.2021 23:47:35 - DB is authanticated.
+
+02.17.2021 23:53:48 - Program Exit
+
+
+02.17.2021 23:57:14 - Program Started
+02.17.2021 23:57:18 - FTP Enabled.
+
+02.17.2021 23:57:18 - DB is authanticated.
+
+02.17.2021 23:57:36 - Program Exit
+
+
+02.17.2021 23:57:48 - Program Started
+02.17.2021 23:58:05 - FTP Enabled.
+
+02.17.2021 23:58:05 - DB is authanticated.
+
+02.17.2021 23:59:11 - Program Exit
+
+
+02.18.2021 00:01:49 - Program Started
+02.18.2021 00:02:06 - FTP Enabled.
+
+02.18.2021 00:02:06 - DB is authanticated.
+
+02.18.2021 00:02:10 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.18.2021 00:02:11 - DB 'mbd' is selected for backup CHECKED
+
+02.18.2021 00:02:13 - Selected DB's: LOGO_DB,mbd
+02.18.2021 00:03:23 - Auto Backup enabled at 18.02.2021 00:03:23
+
+
+02.18.2021 00:05:02 - Auto Backup Disabled at 18.02.2021 00:05:02
+
+
+02.18.2021 00:05:20 - Auto Backup enabled at 18.02.2021 00:05:20
+
+
+02.18.2021 00:06:31 - Program Exit
+
+
+02.18.2021 00:06:49 - Program Started
+02.18.2021 00:06:53 - FTP Enabled.
+
+02.18.2021 00:06:53 - DB is authanticated.
+
+02.18.2021 00:07:12 - DB 'mbd' is selected for backup CHECKED
+
+02.18.2021 00:07:13 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.18.2021 00:07:14 - Selected DB's: LOGO_DB,mbd
+02.18.2021 00:07:55 - Auto Backup enabled at 18.02.2021 00:07:55
+
+
+02.18.2021 00:09:24 - Program Exit
+
+
+02.18.2021 00:10:02 - Program Started
+02.18.2021 00:10:10 - FTP Enabled.
+
+02.18.2021 00:10:10 - DB is authanticated.
+
+02.18.2021 00:10:21 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.18.2021 00:10:22 - DB 'mbd' is selected for backup CHECKED
+
+02.18.2021 00:10:23 - Selected DB's: LOGO_DB,mbd
+02.18.2021 00:10:58 - Auto Backup enabled at 18.02.2021 00:10:58
+
+
+02.18.2021 00:13:10 - Program Exit
+
+
+02.18.2021 00:14:14 - Program Started
+02.18.2021 00:14:17 - FTP Enabled.
+
+02.18.2021 00:14:17 - DB is authanticated.
+
+02.18.2021 00:14:28 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.18.2021 00:14:29 - DB 'mbd' is selected for backup CHECKED
+
+02.18.2021 00:14:30 - Selected DB's: LOGO_DB,mbd
+02.18.2021 00:15:02 - Auto Backup enabled at 18.02.2021 00:15:02
+
+
+02.18.2021 00:23:07 - Program Started
+02.18.2021 00:23:10 - FTP Enabled.
+
+02.18.2021 00:23:10 - DB is authanticated.
+
+02.18.2021 00:23:18 - DB 'mbd' is selected for backup CHECKED
+
+02.18.2021 00:23:19 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.18.2021 00:23:20 - Selected DB's: LOGO_DB,mbd
+02.18.2021 00:23:43 - Auto Backup enabled at 18.02.2021 00:23:43
+
+
+02.18.2021 00:25:27 - Program Exit
+
+
+02.18.2021 00:28:37 - Program Started
+02.18.2021 00:28:41 - FTP Enabled.
+
+02.18.2021 00:28:41 - DB is authanticated.
+
+02.18.2021 00:28:45 - DB is authanticated.
+
+02.18.2021 00:28:51 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.18.2021 00:28:52 - DB 'mbd' is selected for backup CHECKED
+
+02.18.2021 00:28:53 - Selected DB's: LOGO_DB,mbd
+02.18.2021 00:30:23 - Program Exit
+
+
+02.18.2021 00:30:29 - Program Started
+02.18.2021 00:30:32 - FTP Enabled.
+
+02.18.2021 00:30:32 - DB is authanticated.
+
+02.18.2021 00:42:50 - Program Started
+02.18.2021 00:42:57 - FTP Enabled.
+
+02.18.2021 00:42:57 - DB is authanticated.
+
+02.18.2021 00:43:08 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.18.2021 00:43:09 - DB 'mbd' is selected for backup CHECKED
+
+02.18.2021 00:43:10 - Selected DB's: LOGO_DB,mbd
+02.18.2021 00:43:39 - Auto Backup enabled at 18.02.2021 00:43:39
+
+
+02.18.2021 00:47:31 - Program Started
+02.18.2021 00:47:34 - FTP Enabled.
+
+02.18.2021 00:47:34 - DB is authanticated.
+
+02.18.2021 00:47:45 - DB 'mbd' is selected for backup CHECKED
+
+02.18.2021 00:47:45 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.18.2021 00:47:46 - Selected DB's: LOGO_DB,mbd
+02.18.2021 00:47:59 - Auto Backup enabled at 18.02.2021 00:47:59
+
+
+02.18.2021 00:48:38 - Program Exit
+
+
+02.18.2021 00:52:58 - Program Started
+02.18.2021 00:53:01 - FTP Enabled.
+
+02.18.2021 00:53:01 - DB is authanticated.
+
+02.18.2021 00:53:18 - DB 'mbd' is selected for backup CHECKED
+
+02.18.2021 00:53:19 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.18.2021 00:53:20 - Selected DB's: LOGO_DB,mbd
+02.18.2021 00:53:39 - Auto Backup enabled at 18.02.2021 00:53:39
+
+
+02.18.2021 09:58:22 - Program Started
+02.18.2021 09:58:25 - FTP Enabled.
+
+02.18.2021 09:58:25 - DB is authanticated.
+
+02.18.2021 09:58:41 - DB 'mbd' is selected for backup CHECKED
+
+02.18.2021 09:58:42 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.18.2021 09:58:43 - Selected DB's: LOGO_DB,mbd
+02.18.2021 09:59:23 - Auto Backup enabled at 18.02.2021 09:59:23
+
+
+02.18.2021 10:13:54 - Program Started
+02.18.2021 10:13:58 - FTP Enabled.
+
+02.18.2021 10:13:58 - DB is authanticated.
+
+02.18.2021 10:14:26 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.18.2021 10:14:27 - DB 'mbd' is selected for backup CHECKED
+
+02.18.2021 10:14:30 - Selected DB's: LOGO_DB,mbd
+02.18.2021 10:14:43 - Auto Backup enabled at 18.02.2021 10:14:43
+
+
+02.18.2021 10:19:02 - Ok its time to Backup. Trying to Backup.
+02.18.2021 10:20:29 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '2'.
+02.18.2021 10:20:33 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '2'.
+02.18.2021 10:20:33 - Backup Task Completed!
+
+
+02.18.2021 10:51:47 - Program Started
+02.18.2021 10:52:10 - FTP Enabled.
+
+02.18.2021 10:52:10 - DB is authanticated.
+
+02.18.2021 10:52:22 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.18.2021 10:52:22 - DB 'mbd' is selected for backup CHECKED
+
+02.18.2021 10:52:24 - Selected DB's: LOGO_DB,mbd
+02.18.2021 10:52:55 - Auto Backup enabled at 18.02.2021 10:52:55
+
+
+02.18.2021 10:53:31 - Ok its time to Backup. Trying to Backup.
+02.18.2021 10:54:43 - Program Started
+02.18.2021 10:54:46 - FTP Enabled.
+
+02.18.2021 10:54:46 - DB is authanticated.
+
+02.18.2021 10:54:57 - DB is authanticated.
+
+02.18.2021 10:55:01 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.18.2021 10:55:01 - DB 'mbd' is selected for backup CHECKED
+
+02.18.2021 10:55:02 - Selected DB's: LOGO_DB,mbd
+02.18.2021 10:55:32 - Auto Backup enabled at 18.02.2021 10:55:32
+
+
+02.18.2021 10:56:08 - Ok its time to Backup. Trying to Backup.
+02.18.2021 10:56:18 - ERROR IN BACKUP.
+02.18.2021 10:56:53 - Ok its time to Backup. Trying to Backup.
+02.18.2021 10:56:53 - Backup is Already busy.
+02.18.2021 10:57:06 - Program Exit
+
+
+02.19.2021 11:43:42 - Program Started
+02.19.2021 11:43:55 - FTP Enabled.
+
+02.19.2021 11:43:55 - DB is authanticated.
+
+02.19.2021 11:44:00 - Selected DB's:
+02.19.2021 11:44:03 - FTP Auth success.
+
+02.19.2021 12:18:00 - Program Exit
+
+
+02.19.2021 14:34:43 - Program Started
+02.19.2021 14:34:49 - FTP Enabled.
+
+02.19.2021 14:34:49 - DB is authanticated.
+
+02.19.2021 14:34:58 - DB 'LOGO_DB' is selected for backup CHECKED
+
+02.19.2021 14:34:59 - DB 'mbd' is selected for backup CHECKED
+
+02.19.2021 14:35:00 - Selected DB's: LOGO_DB,mbd
+02.19.2021 14:36:27 - Auto Backup enabled at 19.02.2021 14:36:27
+
+
+02.19.2021 14:37:35 - Ok its time to Backup. Trying to Backup.
+02.19.2021 14:39:06 - Backup has been completed successfuly of '2'DB. Total DB's to been backed up are '2'.
+02.19.2021 14:39:19 - Backup has been completed successfuly of '1'DB. Total DB's to been backed up are '2'.
+02.19.2021 14:39:19 - Backup Task Completed!
+
+
+02.22.2021 14:56:54 - Program Started
+02.22.2021 14:57:03 - Program Exit
+
+
+02.22.2021 14:57:38 - Program Started
+02.22.2021 14:57:43 - Program Exit
+
+
+02.22.2021 15:03:02 - Program Started
+02.22.2021 15:03:09 - Program Exit
+
+
+02.22.2021 15:04:19 - Program Started
+02.22.2021 15:04:24 - Program Exit
+
+
+02.22.2021 15:04:44 - Program Started
+02.22.2021 15:04:50 - Program Exit
+
+
+02.22.2021 15:06:01 - Program Started
+02.22.2021 15:06:13 - Program Exit
+
+
+02.22.2021 15:06:25 - Program Started
+02.22.2021 15:07:05 - Program Exit
+
+
+02.22.2021 15:07:44 - Program Started
+02.22.2021 15:08:11 - Program Exit
+
+
+02.22.2021 15:08:38 - Program Started
+02.22.2021 15:08:41 - Program Exit
+
+
+02.22.2021 15:09:10 - Program Started
+02.22.2021 15:09:12 - Program Exit
+
+
+02.22.2021 15:09:21 - Program Started
+02.22.2021 15:09:40 - Program Exit
+
+
+02.22.2021 15:10:20 - Program Started
+02.22.2021 15:10:22 - Program Exit
+
+
+02.22.2021 15:10:38 - Program Started
+02.22.2021 15:10:55 - Program Exit
+
+
+02.22.2021 15:11:21 - Program Started
+02.22.2021 15:11:40 - Program Exit
+
+
+02.22.2021 16:22:49 - Program Started
+02.22.2021 16:22:52 - Program Exit
+
+
+02.22.2021 16:24:04 - Program Started
+02.22.2021 16:25:14 - Program Exit
+
+
+02.22.2021 16:29:15 - Program Started
+02.22.2021 16:29:27 - Program Exit
+
+
+02.22.2021 16:31:44 - Program Started
+02.22.2021 16:31:58 - Program Exit
+
+
+02.22.2021 16:33:00 - Program Started
+02.22.2021 16:33:06 - Program Exit
+
+
+02.22.2021 16:33:39 - Program Started
+02.22.2021 16:33:52 - Program Exit
+
+
+02.22.2021 16:34:39 - Program Started
+02.22.2021 16:34:42 - Program Exit
+
+
+02.22.2021 16:34:54 - Program Started
+02.22.2021 16:35:02 - Program Exit
+
+
+02.22.2021 16:36:08 - Program Started
+02.22.2021 16:36:15 - Program Exit
+
+
+02.22.2021 16:36:40 - Program Started
+02.22.2021 16:37:04 - Program Exit
+
+
+02.22.2021 16:37:44 - Program Started
+02.22.2021 16:37:45 - Program Exit
+
+
+02.22.2021 16:38:12 - Program Started
+02.22.2021 16:38:17 - Program Exit
+
+
+02.22.2021 16:38:26 - Program Started
+02.22.2021 16:38:35 - Program Exit
+
+
+02.22.2021 16:40:10 - Program Started
+02.22.2021 16:40:20 - Program Exit
+
+
+02.22.2021 16:40:42 - Program Started
+02.22.2021 16:40:46 - Program Exit
+
+
+02.22.2021 16:41:38 - Program Started
+02.22.2021 16:41:49 - Program Exit
+
+
+03.26.2021 23:04:58 - Program Started
+03.26.2021 23:05:06 - FTP Enabled.
+
+03.26.2021 23:05:06 - DB is authanticated.
+
+03.26.2021 23:05:11 - DB 'LOGO_DB' is selected for backup CHECKED
+
+03.26.2021 23:05:12 - DB 'mbd' is selected for backup CHECKED
+
+03.26.2021 23:05:13 - DB 'ReportServer$STDSERVER' is selected for backup CHECKED
+
+03.26.2021 23:05:13 - DB 'ReportServer$STDSERVERTempDB' is selected for backup CHECKED
+
+03.26.2021 23:05:17 - Selected DB's: LOGO_DB,mbd,ReportServer$STDSERVER,ReportServer$STDSERVERTempDB
+03.26.2021 23:06:35 - Program Started
+03.26.2021 23:06:45 - FTP Enabled.
+
+03.26.2021 23:06:45 - DB is authanticated.
+
+03.26.2021 23:06:51 - DB 'LOGO_DB' is selected for backup CHECKED
+
+03.26.2021 23:06:52 - DB 'mbd' is selected for backup CHECKED
+
+03.26.2021 23:06:53 - DB 'ReportServer$STDSERVER' is selected for backup CHECKED
+
+03.26.2021 23:06:54 - DB 'ReportServer$STDSERVERTempDB' is selected for backup CHECKED
+
+03.26.2021 23:06:57 - Selected DB's: LOGO_DB,mbd,ReportServer$STDSERVER,ReportServer$STDSERVERTempDB
+04.02.2021 15:22:40 - Program Started
+04.02.2021 15:22:43 - Program Exit
+
+
+04.26.2021 12:45:09 - Program Started
+04.26.2021 12:45:16 - Program Exit
+
+
+04.26.2021 12:45:42 - Program Started
+04.26.2021 12:45:44 - Program Exit
+
+
+04.26.2021 12:50:27 - Program Started
+04.26.2021 12:50:30 - Program Exit
+
+
+04.26.2021 15:09:39 - Program Started
+04.26.2021 15:09:50 - Program Exit
+
+
+04.26.2021 15:11:01 - Program Started
+04.26.2021 15:11:03 - Program Exit
+
+

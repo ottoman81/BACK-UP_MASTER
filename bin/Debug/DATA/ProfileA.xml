@@ -1,0 +1,63 @@
+<?xml version="1.0" standalone="yes"?>
+<Category>
+  <xs:schema id="Category" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="Category" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="SrNo" type="xs:int" minOccurs="0" />
+                <xs:element name="SqlServer" type="xs:string" minOccurs="0" />
+                <xs:element name="SqlUser" type="xs:string" minOccurs="0" />
+                <xs:element name="SqlPassword" type="xs:string" minOccurs="0" />
+                <xs:element name="RemoteDIR" type="xs:string" minOccurs="0" />
+                <xs:element name="FtpChk" type="xs:string" minOccurs="0" />
+                <xs:element name="FtpServer" type="xs:string" minOccurs="0" />
+                <xs:element name="FtpPort" type="xs:string" minOccurs="0" />
+                <xs:element name="FtpUser" type="xs:string" minOccurs="0" />
+                <xs:element name="FtpPassword" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table>
+    <SrNo>1</SrNo>
+    <SqlServer>OTTOMANN\STDSERVER</SqlServer>
+    <SqlUser>BgDhr7Ywdue*1*2*85KpCzzDdQ==</SqlUser>
+    <SqlPassword>Yg4gQQ1vND*1*2*KQxjMe0Tr5g==</SqlPassword>
+    <RemoteDIR>D8Nyg3PqKWZJePttbWR*1*2*Jw==</RemoteDIR>
+    <FtpChk>1</FtpChk>
+    <FtpServer>MWai4ArknY*1*2*jhGnzTmzaIr/1t9xqBtcGvFB0WDLD8SeBoeEmVG*1*2*6e4YyuUhFj01H</FtpServer>
+    <FtpPort>c3*1*2*HQnIqEhaOXqrg3Vrs7w==</FtpPort>
+    <FtpUser>Q*1*2*IRDb/XHz2eSHG9ylNXdM9UMgyN*1*2*KhrLgUuvW9Hwa4=</FtpUser>
+    <FtpPassword>r5T5yeHokRjpb5j*1*2*U*1*2*tWHbF2hz*1*2*YN7pA8t1blaBbl0k=</FtpPassword>
+  </Table>
+  <Table>
+    <SrNo>2</SrNo>
+    <SqlServer>OTTOMANN\STDSERVER</SqlServer>
+    <SqlUser>BgDhr7Ywdue*1*2*85KpCzzDdQ==</SqlUser>
+    <SqlPassword>Yg4gQQ1vND*1*2*KQxjMe0Tr5g==</SqlPassword>
+    <RemoteDIR>D8Nyg3PqKWZJePttbWR*1*2*Jw==</RemoteDIR>
+    <FtpChk>1</FtpChk>
+    <FtpServer>MWai4ArknY*1*2*jhGnzTmzaIr/1t9xqBtcGvFB0WDLD8SeBoeEmVG*1*2*6e4YyuUhFj01H</FtpServer>
+    <FtpPort>c3*1*2*HQnIqEhaOXqrg3Vrs7w==</FtpPort>
+    <FtpUser>Q*1*2*IRDb/XHz2eSHG9ylNXdM9UMgyN*1*2*KhrLgUuvW9Hwa4=</FtpUser>
+    <FtpPassword>r5T5yeHokRjpb5j*1*2*U*1*2*tWHbF2hz*1*2*YN7pA8t1blaBbl0k=</FtpPassword>
+  </Table>
+  <Table>
+    <SrNo>3</SrNo>
+    <SqlServer>OTTOMANN\STDSERVER</SqlServer>
+    <SqlUser>BgDhr7Ywdue*1*2*85KpCzzDdQ==</SqlUser>
+    <SqlPassword>Yg4gQQ1vND*1*2*KQxjMe0Tr5g==</SqlPassword>
+    <RemoteDIR>D8Nyg3PqKWZJePttbWR*1*2*Jw==</RemoteDIR>
+    <FtpChk>1</FtpChk>
+    <FtpServer>SFxTRvJP7Ns4Qucip4LRN4vBA/A1Z229e1dpAdkK2uI=</FtpServer>
+    <FtpPort>c3*1*2*HQnIqEhaOXqrg3Vrs7w==</FtpPort>
+    <FtpUser>nE24K6SVK7uf6/q7Wi*1*2*7A8uvLNY/sPUx65QZVc/VDSA=</FtpUser>
+    <FtpPassword>2gfnQB0TlVznbV8AuvxmT12aBw84PtaLBZMELaXqA3U=</FtpPassword>
+  </Table>
+</Category>

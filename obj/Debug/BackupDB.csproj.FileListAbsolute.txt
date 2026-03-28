@@ -1,0 +1,100 @@
+C:\Users\primeit\Downloads\Compressed\CheckComboBoxTest\CheckComboBoxTest\bin\Debug\CheckComboBoxTest.exe
+C:\Users\primeit\Downloads\Compressed\CheckComboBoxTest\CheckComboBoxTest\bin\Debug\CheckComboBoxTest.pdb
+C:\Users\primeit\Downloads\Compressed\CheckComboBoxTest\CheckComboBoxTest\obj\Debug\CheckComboBoxTest.FrmMain.resources
+C:\Users\primeit\Downloads\Compressed\CheckComboBoxTest\CheckComboBoxTest\obj\Debug\CheckComboBoxTest.Properties.Resources.resources
+C:\Users\primeit\Downloads\Compressed\CheckComboBoxTest\CheckComboBoxTest\obj\Debug\BackupDB.csproj.GenerateResource.Cache
+C:\Users\primeit\Downloads\Compressed\CheckComboBoxTest\CheckComboBoxTest\obj\Debug\CheckComboBoxTest.exe
+C:\Users\primeit\Downloads\Compressed\CheckComboBoxTest\CheckComboBoxTest\obj\Debug\CheckComboBoxTest.pdb
+C:\Users\primeit\Downloads\Compressed\CheckComboBoxTest\CheckComboBoxTest\obj\Debug\Interop.DtrHostLib.dll
+C:\Users\primeit\Downloads\Compressed\CheckComboBoxTest\CheckComboBoxTest\obj\Debug\BackupDB.csproj.ResolveComReference.cache
+C:\Users\primeit\Downloads\Compressed\CheckComboBoxTest\CheckComboBoxTest\bin\Debug\CheckComboBoxTest.exe.config
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\BackupSQLServer.exe.config
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupDB.csproj.ResolveComReference.cache
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\BackupSQLServer.exe
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\BackupSQLServer.pdb
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.ConnectionInfo.dll
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.Management.Sdk.Sfc.dll
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.Smo.dll
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.SmoExtended.dll
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.SqlEnum.dll
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.Dmf.dll
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.ServiceBrokerEnum.dll
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.RegSvrEnum.dll
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.FrmMain.resources
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.Kişisel_Yedek.resources
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.Lisansiletisim.resources
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.Properties.Resources.resources
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupDB.csproj.GenerateResource.Cache
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.exe
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.pdb
+C:\Users\Batuhan.DESKTOP-HGB1LD4\Desktop\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupDB.csprojResolveAssemblyReference.cache
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\BackupSQLServer.exe.config
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupDB.csproj.ResolveComReference.cache
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.exe
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.pdb
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\BackupSQLServer.exe
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\BackupSQLServer.pdb
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.ConnectionInfo.dll
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.Management.Sdk.Sfc.dll
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.Smo.dll
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.SmoExtended.dll
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.SqlEnum.dll
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.Dmf.dll
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.ServiceBrokerEnum.dll
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.RegSvrEnum.dll
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupDB.csprojResolveAssemblyReference.cache
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.FrmMain.resources
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.Kişisel_Yedek.resources
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.Lisansiletisim.resources
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.Properties.Resources.resources
+F:\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupDB.csproj.GenerateResource.Cache
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\BackupSQLServer.exe.config
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupDB.csproj.ResolveComReference.cache
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.exe
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.pdb
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\BackupSQLServer.exe
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\BackupSQLServer.pdb
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.ConnectionInfo.dll
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.Management.Sdk.Sfc.dll
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.Smo.dll
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.SmoExtended.dll
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.SqlEnum.dll
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.Dmf.dll
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.ServiceBrokerEnum.dll
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.RegSvrEnum.dll
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupDB.csprojResolveAssemblyReference.cache
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.FrmMain.resources
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.Kişisel_Yedek.resources
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.Lisansiletisim.resources
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupSQLServer.Properties.Resources.resources
+D:\sql backup\SQL_Server_Remote_Backup-master\CheckComboBoxTest\obj\Debug\BackupDB.csproj.GenerateResource.Cache
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\bin\Debug\BackupSQLServer.exe.config
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupDB.csproj.ResolveComReference.cache
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupSQLServer.exe
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupSQLServer.pdb
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\bin\Debug\BackupSQLServer.exe
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\bin\Debug\BackupSQLServer.pdb
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.ConnectionInfo.dll
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.Management.Sdk.Sfc.dll
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.Smo.dll
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.SmoExtended.dll
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.SqlEnum.dll
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.Dmf.dll
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.ServiceBrokerEnum.dll
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\bin\Debug\Microsoft.SqlServer.RegSvrEnum.dll
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupDB.csprojResolveAssemblyReference.cache
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupSQLServer.FrmMain.resources
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupSQLServer.Kişisel_Yedek.resources
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupSQLServer.Lisansiletisim.resources
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupSQLServer.Properties.Resources.resources
+D:\sql backup\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupDB.csproj.GenerateResource.Cache
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\bin\Debug\BackupSQLServer.exe.config
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupDB.csproj.ResolveComReference.cache
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupSQLServer.exe
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupSQLServer.pdb
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupDB.csprojResolveAssemblyReference.cache
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupSQLServer.FrmMain.resources
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupSQLServer.Kişisel_Yedek.resources
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupSQLServer.Lisansiletisim.resources
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupSQLServer.Properties.Resources.resources
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\Debug\BackupDB.csproj.GenerateResource.Cache

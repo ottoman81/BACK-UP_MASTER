@@ -1,0 +1,8 @@
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\bin\x86\Debug\BackupSQLServer.exe.config
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\x86\Debug\BackupDB.csproj.ResolveComReference.cache
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\x86\Debug\BackupSQLServer.FrmMain.resources
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\x86\Debug\BackupSQLServer.Kişisel_Yedek.resources
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\x86\Debug\BackupSQLServer.Lisansiletisim.resources
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\x86\Debug\BackupSQLServer.Properties.Resources.resources
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\x86\Debug\BackupDB.csproj.GenerateResource.Cache
+E:\Batuhan Projeler\BACKUP MASTER\CheckComboBoxTest\obj\x86\Debug\BackupDB.csprojResolveAssemblyReference.cache
